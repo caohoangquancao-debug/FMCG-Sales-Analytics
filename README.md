@@ -66,7 +66,7 @@ MoM/WoW = (doanh thu kỳ hiện tại / doanh thu kỳ trước − 1) × 100%.
 
 Xem chi tiết: [FMCG Business Insights Report (PDF)](report/FMCG_Business_Insights.pdf).
 
-## 6. Cấu trúc project đề xuất
+## 6. Cấu trúc project 
 
 ```text
 FMCG-Sales-Analytics/
@@ -84,13 +84,13 @@ FMCG-Sales-Analytics/
 
 ## 7. Cách sử dụng
 
-1. Mở workbook Excel để xem dữ liệu sạch và các báo cáo PivotTable.
-2. Nếu cần làm mới Power Query, tải CSV ở nguồn trên và cập nhật đường dẫn nguồn trong Excel.
-3. Mở file PBIX bằng Power BI Desktop; cập nhật đường dẫn đến workbook nếu Power BI không tìm thấy nguồn. Kiểm tra bộ lọc Country và Month.
-4. Đọc PDF để xem nhanh dashboard và các đề xuất nghiệp vụ.
+- **Excel:** Xem dữ liệu và các báo cáo PivotTable.
+- **Power BI:** Tương tác với dashboard và bộ lọc.
+- **PDF:** Xem báo cáo tổng hợp và Business Insights.
 
-## 8. Giới hạn
+## 8. Giới hạn phân tích
 
-Dữ liệu chỉ bao gồm 8 tháng, chưa đủ để kết luận tính mùa vụ theo năm. Không có giá vốn, mục tiêu bán hàng, mã đơn hàng, tồn kho hoặc thông tin phân bổ địa bàn; do đó không suy ra lợi nhuận, tỷ lệ hoàn thành chỉ tiêu hay năng suất nhân viên. Các đề xuất là hướng kiểm tra tiếp theo, không phải kết luận nhân quả.
+- Dữ liệu chỉ bao gồm 8 tháng trong năm 2022.
+- Chưa có thông tin về chi phí, lợi nhuận và chỉ tiêu bán hàng.
 
-**Tác giả:** Cao Hoàng Quân — Dự án cá nhân phục vụ portfolio Data Analytics.
+**Tác giả:** Cao Hoàng Quân
